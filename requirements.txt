@@ -1,0 +1,4 @@
+# The local implementation uses only the Python standard library (3.10+).
+# AWS paths only:
+boto3
+redis
